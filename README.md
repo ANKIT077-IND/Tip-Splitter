@@ -1,17 +1,5 @@
 # tip_splitter
 
-A new Flutter project.
+A Tip Splitter App helps a group of people calculate and split a restaurant bill, including the tip, equally or by individual contribution.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="1080" height="2412" alt="Screenshot_20261222_161121" src="https://github.com/user-attachments/assets/d0f81e3a-7293-41c5-bb94-ec78276ad14f" />
